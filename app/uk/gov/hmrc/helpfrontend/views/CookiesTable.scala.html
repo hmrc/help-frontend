@@ -16,9 +16,9 @@
 
 @import uk.gov.hmrc.helpfrontend.viewmodels.Cookie
 
-@this(govukTable: GovukTable, hmrcReportTechnicalIssueHelper: HmrcReportTechnicalIssueHelper)
+@this(govukTable: GovukTable)
 
-@(id: String, section: String, cookieIds: Seq[String], captionClasses: String = "")(implicit request: RequestHeader, messages: Messages)
+@(id: String, section: String, cookieIds: Seq[String], captionClasses: String = "")(implicit messages: Messages)
 @cookies = @{
   for (cookieId <- cookieIds) yield
     Cookie(
