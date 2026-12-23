@@ -23,14 +23,9 @@
 )
 @(pageTitle: Option[String] = None)(contentBlock: Html)(implicit request: RequestHeader, messages: Messages, appConfig: AppConfig)
 
-@content = {
-  @contentBlock
-  @hmrcReportTechnicalIssueHelper()
-}
-
 @hmrcLayout(HmrcStandardPageParams(
     pageTitle = pageTitle,
     banners = Banners(displayHmrcBanner = true),
     isWelshTranslationAvailable = true,
     serviceURLs = ServiceURLs(accessibilityStatementUrl = appConfig.accessibilityStatementUrl)
-))(content)
+))(contentBlock)
