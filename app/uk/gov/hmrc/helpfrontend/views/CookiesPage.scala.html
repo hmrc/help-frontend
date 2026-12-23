@@ -20,7 +20,7 @@
 @import uk.gov.hmrc.hmrcfrontend.views.viewmodels.newtablinkhelper.NewTabLinkHelper
 @import uk.gov.hmrc.hmrcfrontend.config.ServiceNavigationConfig
 
-@this(layout: Layout, newTabLinkHelper: HmrcNewTabLinkHelper, cookiesTable: CookiesTable, serviceNavigationConfig: ServiceNavigationConfig)
+@this(layout: Layout, newTabLinkHelper: HmrcNewTabLinkHelper, cookiesTable: CookiesTable, serviceNavigationConfig: ServiceNavigationConfig, hmrcReportTechnicalIssueHelper: HmrcReportTechnicalIssueHelper)
 
 @()(implicit request: Request[_], messages: Messages, appConfig: AppConfig)
 @surveyLink = {
@@ -165,4 +165,6 @@
       classList = Some("link-to-cookie-settings")
     ))@messages("general.fullstop")
   </p>
+
+  @hmrcReportTechnicalIssueHelper()
 }

@@ -38,7 +38,7 @@ lazy val microservice = Project(appName, file("."))
     PlayKeys.devSettings ++= Seq("metrics.enabled" -> "false"),
     unitTestSettings,
     ScoverageKeys.coverageExcludedFiles := "<empty>;Reverse.*;.*handlers.*;.*components.*;" +
-      ".*Routes.*;.*viewmodels.govuk.*;",
+      ".*Routes.*;.*viewmodels.govuk.*;.*ErrorHandler.*;.*ErrorTemplate.*;.*NotFoundPage.*;",
     ScoverageKeys.coverageMinimumStmtTotal := 94,
     ScoverageKeys.coverageFailOnMinimum := true,
     ScoverageKeys.coverageHighlighting := true

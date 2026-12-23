@@ -17,7 +17,7 @@
 @import uk.gov.hmrc.helpfrontend.config.AppConfig
 @import uk.gov.hmrc.helpfrontend.views.html.Layout
 
-@this(layout: Layout)
+@this(layout: Layout, hmrcReportTechnicalIssueHelper: HmrcReportTechnicalIssueHelper)
 
 @()(implicit request: Request[_], messages: Messages, appConfig: AppConfig)
 @layout(pageTitle = Some(messages("help.online_terms.title"))) {
@@ -255,4 +255,6 @@
   @messages("help.online_terms.shared_workspace.para_10.part_1")
   <a class=govuk-link href="http://www.hmrc.gov.uk/terms/">@messages("help.online_terms.shared_workspace.para_10.link_text")</a>@messages("help.online_terms.shared_workspace.para_10.part_2")
  </p>
+
+ @hmrcReportTechnicalIssueHelper()
 }
